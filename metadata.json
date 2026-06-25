@@ -1,0 +1,6 @@
+{
+  "name": "AVYROCK",
+  "description": "Your Daily Companion for Hydration Habit Tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
